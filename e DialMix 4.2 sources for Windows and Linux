@@ -1,0 +1,156 @@
+ .editorconfig                              |  18 [32m+[m
+ .gitattributes                             |  10 [32m+[m
+ .github/ISSUE_TEMPLATE/bug_report.yml      |  66 [32m+++[m
+ .github/ISSUE_TEMPLATE/feature_request.yml |  28 [32m+[m
+ .github/PULL_REQUEST_TEMPLATE.md           |  12 [32m+[m
+ .github/workflows/build.yml                | 125 [32m++++[m
+ .gitignore                                 |  82 [32m+++[m
+ CHANGELOG.md                               |  23 [32m+[m
+ CONTRIBUTING.md                            |  31 [32m+[m
+ LICENSE                                    |  21 [32m+[m
+ LICENSES/GPL-3.0.txt                       | 674 [32m++++++++++++++++++++++[m
+ LICENSES/LGPL-3.0.txt                      | 165 [32m++++++[m
+ Makefile                                   |  41 [32m++[m
+ README.md                                  | 243 [32m++++++++[m
+ README.ru.md                               | 243 [32m++++++++[m
+ SECURITY.md                                |  17 [32m+[m
+ THIRD_PARTY_NOTICES.md                     |  37 [32m++[m
+ assets/license.svg                         |   8 [32m+[m
+ assets/platforms.svg                       |   8 [32m+[m
+ assets/version.svg                         |   8 [32m+[m
+ build/assemble.py                          |  95 [32m++++[m
+ build/assets.py                            |  15 [32m+[m
+ build/locales.py                           | 115 [32m++++[m
+ build/package.py                           |  21 [32m+[m
+ build/resources.py                         |  61 [32m++[m
+ build/verify.py                            |  88 [32m+++[m
+ codemeta.json                              |  16 [32m+[m
+ dark.css                                   |  71 [32m+++[m
+ docs/releases/4.2.en.md                    |  30 [32m+[m
+ docs/releases/4.2.ru.md                    |  30 [32m+[m
+ docs/screenshots.md                        |  18 [32m+[m
+ docs/screenshots/general-en.png            | Bin [31m0[m -> [32m53076[m bytes
+ docs/screenshots/general-ru.png            | Bin [31m0[m -> [32m59313[m bytes
+ docs/screenshots/home-dark-en.png          | Bin [31m0[m -> [32m61512[m bytes
+ docs/screenshots/home-dark-ru.png          | Bin [31m0[m -> [32m61421[m bytes
+ docs/screenshots/home-light-en.png         | Bin [31m0[m -> [32m59785[m bytes
+ docs/screenshots/home-light-ru.png         | Bin [31m0[m -> [32m59713[m bytes
+ docs/screenshots/keys-en.png               | Bin [31m0[m -> [32m68208[m bytes
+ docs/screenshots/keys-ru.png               | Bin [31m0[m -> [32m69999[m bytes
+ docs/screenshots/library-en.png            | Bin [31m0[m -> [32m49427[m bytes
+ docs/screenshots/library-ru.png            | Bin [31m0[m -> [32m50443[m bytes
+ docs/screenshots/look-en.png               | Bin [31m0[m -> [32m61008[m bytes
+ docs/screenshots/look-ru.png               | Bin [31m0[m -> [32m60121[m bytes
+ docs/screenshots/mixer-en.png              | Bin [31m0[m -> [32m57229[m bytes
+ docs/screenshots/mixer-ru.png              | Bin [31m0[m -> [32m53991[m bytes
+ docs/screenshots/picture-en.png            | Bin [31m0[m -> [32m36972[m bytes
+ docs/screenshots/picture-ru.png            | Bin [31m0[m -> [32m40603[m bytes
+ docs/screenshots/settings-en.png           | Bin [31m0[m -> [32m47715[m bytes
+ docs/screenshots/settings-ru.png           | Bin [31m0[m -> [32m47373[m bytes
+ docs/screenshots/terminal-en.png           | Bin [31m0[m -> [32m42869[m bytes
+ docs/screenshots/terminal-ru.png           | Bin [31m0[m -> [32m47193[m bytes
+ docs/screenshots/windows-en.png            | Bin [31m0[m -> [32m46703[m bytes
+ docs/screenshots/windows-ru.png            | Bin [31m0[m -> [32m43027[m bytes
+ linux/audio.py                             | 165 [32m++++++[m
+ linux/cli.py                               | 299 [32m++++++++++[m
+ linux/core.py                              | 268 [32m+++++++++[m
+ linux/desktop.py                           | 226 [32m++++++++[m
+ linux/dialmix                              |   2 [32m+[m
+ linux/dialmix-gui                          |   2 [32m+[m
+ linux/dialmix.desktop                      |  11 [32m+[m
+ linux/dialmix.png                          | Bin [31m0[m -> [32m2502[m bytes
+ linux/gui.py                               | 881 [32m+++++++++++++++++++++++++++++[m
+ linux/i18n.py                              |  85 [32m+++[m
+ linux/native.c                             |   2 [32m+[m
+ linux/ui.py                                | 198 [32m+++++++[m
+ locales/en.json                            | 367 [32m++++++++++++[m
+ locales/ru.json                            | 369 [32m++++++++++++[m
+ packaging/AppImage.py                      |  65 [32m+++[m
+ packaging/AppRun                           |   9 [32m+[m
+ packaging/build-linux.sh                   |   8 [32m+[m
+ packaging/build-rpm.sh                     |  13 [32m+[m
+ packaging/bundle.py                        |  22 [32m+[m
+ packaging/dialmix.spec                     |  46 [32m++[m
+ packaging/install.py                       |  63 [32m+++[m
+ packaging/iso-runtime.py                   |  39 [32m++[m
+ packaging/publish.py                       |  48 [32m++[m
+ packaging/release.py                       |  93 [32m+++[m
+ packaging/repository.py                    |  34 [32m++[m
+ packaging/rpm_v4.py                        | 132 [32m+++++[m
+ src/DialMix.c                              | 279 [32m+++++++++[m
+ src/DialMix.ico                            | Bin [31m0[m -> [32m14847[m bytes
+ src/DialMix.manifest                       |  29 [32m+[m
+ src/DialMix.rc                             |  45 [32m++[m
+ src/build.cmd                              |  15 [32m+[m
+ src/checks/mkstubs.py                      |  15 [32m+[m
+ src/checks/test.sh                         |  16 [32m+[m
+ src/checks/ui-driver.c                     |   4 [32m+[m
+ src/checks/ui-test.c                       | 586 [32m+++++++++++++++++++[m
+ src/console.c                              | 503 [32m++++++++++++++++[m
+ src/drawing.h                              | 228 [32m++++++++[m
+ src/events.h                               | 458 [32m+++++++++++++++[m
+ src/icons/app-placeholder.svg              |   1 [32m+[m
+ src/icons/back.svg                         |   1 [32m+[m
+ src/icons/check.svg                        |   1 [32m+[m
+ src/icons/chevron-down.svg                 |   1 [32m+[m
+ src/icons/close.svg                        |   1 [32m+[m
+ src/icons/corners.svg                      |   1 [32m+[m
+ src/icons/delete.svg                       |   1 [32m+[m
+ src/icons/edit.svg                         |   1 [32m+[m
+ src/icons/folder.svg                       |   1 [32m+[m
+ src/icons/grip-vertical.svg                |   1 [32m+[m
+ src/icons/image.svg                        |   1 [32m+[m
+ src/icons/keyboard.svg                     |   1 [32m+[m
+ src/icons/minus.svg                        |   1 [32m+[m
+ src/icons/mixer.svg                        |   1 [32m+[m
+ src/icons/moon.svg                         |   1 [32m+[m
+ src/icons/mute.svg                         |   1 [32m+[m
+ src/icons/next.svg                         |   1 [32m+[m
+ src/icons/pause.svg                        |   1 [32m+[m
+ src/icons/play.svg                         |   1 [32m+[m
+ src/icons/plus.svg                         |   1 [32m+[m
+ src/icons/previous.svg                     |   1 [32m+[m
+ src/icons/refresh.svg                      |   1 [32m+[m
+ src/icons/reload.svg                       |   1 [32m+[m
+ src/icons/reset.svg                        |   1 [32m+[m
+ src/icons/search.svg                       |   1 [32m+[m
+ src/icons/settings.svg                     |   1 [32m+[m
+ src/icons/sun.svg                          |   1 [32m+[m
+ src/icons/upload.svg                       |   1 [32m+[m
+ src/icons/volume.svg                       |   1 [32m+[m
+ src/images.h                               | 255 [32m+++++++++[m
+ src/import.h                               | 126 [32m+++++[m
+ src/interaction.h                          | 153 [32m+++++[m
+ src/keys.h                                 | 192 [32m+++++++[m
+ src/language.h                             |  73 [32m+++[m
+ src/order.h                                | 155 [32m+++++[m
+ src/panels.h                               | 155 [32m+++++[m
+ src/personal.h                             | 210 [32m+++++++[m
+ src/platform.h                             | 231 [32m++++++++[m
+ src/runtime.h                              | 243 [32m++++++++[m
+ src/setup.c                                |  87 [32m+++[m
+ src/setup.rc                               |   8 [32m+[m
+ src/shapes.h                               |  35 [32m++[m
+ src/shared/core.h                          |  55 [32m++[m
+ src/terminal.h                             |  19 [32m+[m
+ src/tests.c                                | 167 [32m++++++[m
+ src/theme.h                                | 193 [32m+++++++[m
+ src/vectors.py                             |  26 [32m+[m
+ src/views.h                                | 362 [32m++++++++++++[m
+ src/volume.h                               | 193 [32m+++++++[m
+ style.css                                  |  71 [32m+++[m
+ tests/benchmark.py                         | 133 [32m+++++[m
+ tests/desktop_test.py                      |  56 [32m++[m
+ tests/linux_test.py                        | 151 [32m+++++[m
+ tests/localization_test.py                 | 196 [32m+++++++[m
+ tests/order_bench.c                        |  24 [32m+[m
+ tests/order_property.c                     |  44 [32m++[m
+ tests/packages.py                          |  83 [32m+++[m
+ tests/regressions.py                       | 113 [32m++++[m
+ tests/repository_test.py                   | 142 [32m+++++[m
+ tests/rpm_test.py                          | 109 [32m++++[m
+ tests/session_bench.c                      |  38 [32m++[m
+ tests/setup_test.c                         |  61 [32m++[m
+ tests/switch_stress.py                     |  26 [32m+[m
+ tests/window_stress.py                     |  29 [32m+[m
+ 155 files changed, 12288 insertions(+)

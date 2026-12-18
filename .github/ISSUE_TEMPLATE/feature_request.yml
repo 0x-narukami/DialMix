@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an improvement to DialMix
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do? Which platform and interface do you use?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should happen when you use this feature?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Include a workaround if you have one.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Remove personal details before attaching files.

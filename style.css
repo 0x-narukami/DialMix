@@ -1,0 +1,71 @@
+/* DialMix • Светлая тема. Файл UTF-8. Размеры задаются в px при масштабе 100%.
+   Для обновления нажмите круговую стрелку в настройках. */
+:root {
+    --window-width: 468px;
+    --window-height: 464px;
+    --window-opacity: 1;
+    --window-border-radius: 26px;
+    --window-background-color: #F0F4FA;
+    --window-color: #172941;
+    --window-accent: #1173E5;
+    --popup-width: 256px;
+    --popup-height: 70px;
+    --popup-opacity: 0.88;
+    --popup-border-radius: 22px;
+    --popup-background-color: #152337;
+    --popup-color: #FFFFFF;
+}
+.window {
+    width: var(--window-width);
+    height: var(--window-height);
+    border-radius: var(--window-border-radius);
+    opacity: var(--window-opacity);
+    background-color: var(--window-background-color);
+    color: var(--window-color);
+    --secondary: #5D718B;
+    --accent: var(--window-accent);
+    --success: #12A476;
+    --danger: #D73552;
+    --line: #E3EBF5;
+}
+.popup {
+    width: var(--popup-width);
+    height: var(--popup-height);
+    border-radius: var(--popup-border-radius);
+    opacity: var(--popup-opacity);
+    background-color: var(--popup-background-color);
+    color: var(--popup-color);
+    --track: #46566F;
+    --start: #44D7E8;
+    --end: #6198FF;
+}
+.card {
+    background-color: #FFFFFF;
+    border-radius: 21px;
+}
+.button {
+    background-color: #FFFFFF;
+    color: #2477DA;
+    border-radius: 16px;
+    --icon-size: 22px;
+    --stroke: 2px;
+}
+.button:hover { background-color: #E1EEFF; }
+.button:active { background-color: #CDE2FF; }
+.primary {
+    background-color: #147BF3;
+    color: #FFFFFF;
+    border-radius: 17px;
+}
+.primary:hover { background-color: #086EE2; }
+.primary:active { background-color: #095AC3; }
+.slider {
+    background-color: #DEE8F5;
+    height: 9px;
+    border-radius: 9px;
+    --start: #0CC3CC;
+    --end: #387AFF;
+    --thumb-color: #FFFFFF;
+    --thumb-size: 24px;
+    --mark-color: #FFFFFF;
+}

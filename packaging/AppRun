@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+dir=$(dirname "$(readlink -f "$0")")
+export DIALMIX_IMAGE="${APPIMAGE:-}"
+if [ "${1:-}" = --terminal ]; then
+    shift
+    exec "$dir/usr/lib/dialmix/dialmix" "$@"
+fi
+exec "$dir/usr/lib/dialmix/dialmix-gui" "$@"

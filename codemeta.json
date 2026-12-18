@@ -1,0 +1,16 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "DialMix",
+  "version": "4.2.0",
+  "description": "Per-application volume control for a keyboard dial, hotkeys, desktop and terminal.",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "copyrightHolder": { "@type": "Person", "name": "narukami" },
+  "author": [
+    { "@type": "Thing", "name": "ChatGPT (OpenAI)" },
+    { "@type": "Person", "name": "narukami" }
+  ],
+  "operatingSystem": ["Windows x64", "Linux x86_64"],
+  "programmingLanguage": ["C", "Python"],
+  "inLanguage": ["en", "ru"]
+}

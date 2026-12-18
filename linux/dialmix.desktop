@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=DialMix
+Comment=Per-application volume control
+Comment[ru]=Громкость отдельных приложений
+Exec=dialmix-gui
+Icon=dialmix
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;
+StartupNotify=true
+X-DialMix-License=MIT

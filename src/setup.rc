@@ -1,0 +1,8 @@
+#define DM_SETUP_RES
+#include "DialMix.rc"
+200 RCDATA "DialMix.exe"
+201 RCDATA "console\\dialmix.exe"
+202 RCDATA "..\\style.css"
+203 RCDATA "..\\dark.css"
+204 RCDATA "..\\LICENSE"
+205 RCDATA "..\\THIRD_PARTY_NOTICES.md"

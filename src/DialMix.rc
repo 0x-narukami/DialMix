@@ -1,0 +1,45 @@
+101 ICON "DialMix.ico"
+1 24 "DialMix.manifest"
+1 VERSIONINFO
+FILEVERSION 4,2,0,0
+PRODUCTVERSION 4,2,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004L
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "LegalCopyright", "Copyright (c) 2026 narukami\0"
+            VALUE "Comments", "SPDX-License-Identifier: MIT\0"
+            VALUE "FileVersion", "4.2.0\0"
+#ifdef DM_SETUP_RES
+            VALUE "FileDescription", "DialMix Setup\0"
+            VALUE "InternalName", "DialMix Setup\0"
+            VALUE "OriginalFilename", "Setup.exe\0"
+#else
+#ifdef DM_CONSOLE_RES
+            VALUE "FileDescription", "DialMix Console\0"
+            VALUE "InternalName", "DialMix Console\0"
+            VALUE "OriginalFilename", "dialmix.exe\0"
+#else
+            VALUE "FileDescription", "DialMix - Application volume control\0"
+            VALUE "InternalName", "DialMix\0"
+            VALUE "OriginalFilename", "DialMix.exe\0"
+#endif
+#endif
+            VALUE "ProductName", "DialMix\0"
+            VALUE "ProductVersion", "4.2.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+#ifndef DM_SETUP_RES
+300 RCDATA "..\\LICENSE"
+301 RCDATA "..\\THIRD_PARTY_NOTICES.md"
+#endif
