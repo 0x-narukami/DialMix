@@ -459,7 +459,7 @@ class App(Surface):
         if page=='home':top.addWidget(iconLabel(self.windowIcon(),35))
         elif page!='confirm':top.addWidget(self.button('back',tr('back'),self.back))
         caption=label(title,'title' if page!='library' else '')
-        if page=='library':caption.setWordWrap(True)
+        if page in ('library','mixer'):caption.setWordWrap(True)
         add(top,(caption,1))
         if page=='home':
             add(top,self.button('keyboard',tr('hotkeys'),lambda:self.openKeys('home')),self.button('settings',tr('settings'),lambda:self.go('settings')))
